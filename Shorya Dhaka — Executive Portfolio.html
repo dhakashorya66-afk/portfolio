@@ -1,0 +1,1815 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shorya Dhaka | MBA Candidate — Marketing & Operations</title>
+  <meta name="description" content="Executive portfolio of Shorya Dhaka, MBA candidate in Marketing and Operations, with live affiliate marketing experience and professional certifications." />
+  <meta name="theme-color" content="#0F172A" />
+  <meta property="og:title" content="Shorya Dhaka | Executive Portfolio" />
+  <meta property="og:description" content="MBA candidate portfolio: marketing, Operations, affiliate marketing, certifications and education." />
+  <meta property="og:image" content="profile.jpeg" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              900: '#0F172A',
+              800: '#1E293B',
+              700: '#2D2F92',
+            },
+            brand: {
+              indigo: '#2D2F92',
+              gold: '#D97706',
+              ey: '#FFE600',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Custom subtle reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Executive subtle grid pattern */
+    .bg-grid-pattern {
+      background-image: radial-gradient(rgba(45, 47, 146, 0.1) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+
+    .hero-animated-bg {
+      isolation: isolate;
+      color: #f8fafc;
+      background-color: #090b18;
+      background-image:
+        radial-gradient(rgba(255, 230, 0, 0.12) 1px, transparent 1px),
+        linear-gradient(125deg, #0f172a 4%, #1e293b 38%, #2d2f92 70%, #0f172a 100%);
+      background-size: 32px 32px, 240% 240%;
+      animation: hero-backdrop-flow 16s ease-in-out infinite alternate;
+    }
+    .hero-animated-bg::before,
+    .hero-animated-bg::after {
+      content: "";
+      position: absolute;
+      z-index: 0;
+      width: min(40rem, 92vw);
+      aspect-ratio: 1;
+      border-radius: 9999px;
+      filter: blur(62px);
+      opacity: 0.78;
+      pointer-events: none;
+      animation: hero-drift 12s ease-in-out infinite alternate;
+    }
+    .hero-animated-bg::before {
+      top: -18rem;
+      right: -9rem;
+      background: radial-gradient(circle at 40% 40%, rgba(45, 47, 146, 0.92), rgba(30, 41, 59, 0.52) 44%, transparent 72%);
+    }
+    .hero-animated-bg::after {
+      bottom: -21rem;
+      left: -10rem;
+      background: radial-gradient(circle at 55% 45%, rgba(217, 119, 6, 0.78), rgba(255, 230, 0, 0.3) 40%, transparent 72%);
+      animation-delay: -8s;
+    }
+    @keyframes hero-backdrop-flow {
+      from { background-position: 0 0, 0% 35%; }
+      to { background-position: 32px 32px, 100% 65%; }
+    }
+    @keyframes hero-drift {
+      from { transform: translate3d(-52px, -36px, 0) scale(0.88) rotate(-4deg); }
+      to { transform: translate3d(68px, 54px, 0) scale(1.16) rotate(5deg); }
+    }
+
+    .hero-orbits {
+      position: absolute;
+      z-index: 1;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .hero-orbit {
+      position: absolute;
+      top: 50%;
+      right: -14rem;
+      width: min(52rem, 90vw);
+      height: 23rem;
+      opacity: 0.45;
+      border: 1px solid rgba(255, 230, 0, 0.28);
+      border-radius: 50%;
+      transform: translateY(-50%) rotate(-24deg);
+      animation: orbit-sweep 12s ease-in-out infinite alternate;
+    }
+    .hero-orbit-two {
+      width: min(44rem, 82vw);
+      height: 31rem;
+      right: -9rem;
+      border-color: rgba(99, 102, 241, 0.42);
+      animation-duration: 16s;
+      animation-delay: -7s;
+    }
+    .hero-orbit-three {
+      width: min(58rem, 96vw);
+      height: 14rem;
+      right: -18rem;
+      border-color: rgba(217, 119, 6, 0.36);
+      animation-duration: 19s;
+      animation-delay: -11s;
+    }
+    @keyframes orbit-sweep {
+      from {
+        opacity: 0.22;
+        transform: translate3d(22px, -52%, 0) rotate(-29deg) scale(0.94);
+      }
+      to {
+        opacity: 0.72;
+        transform: translate3d(-38px, -48%, 0) rotate(-17deg) scale(1.06);
+      }
+    }
+
+    .hero-watermark-photo {
+      position: absolute;
+      z-index: 0;
+      top: 68%;
+      left: 50%;
+      right: auto;
+      width: min(72vw, 860px);
+      height: 110%;
+      object-fit: cover;
+      object-position: center 43%;
+      opacity: 0.64;
+      filter: brightness(0.9) saturate(1.18) contrast(1.08);
+      mix-blend-mode: normal;
+      mask-image: linear-gradient(to right, transparent, #000 14%, #000 86%, transparent);
+      pointer-events: none;
+      transform: translate(-50%, -50%);
+      animation: portrait-drift 18s ease-in-out infinite alternate;
+      will-change: transform;
+    }
+    .hero-photo-shade {
+      position: absolute;
+      z-index: 1;
+      inset: 0;
+      pointer-events: none;
+      background:
+        linear-gradient(90deg, rgba(7, 11, 22, 0.42), rgba(7, 11, 22, 0.28) 50%, rgba(7, 11, 22, 0.42)),
+        linear-gradient(0deg, rgba(7, 11, 22, 0.34), transparent 42%, rgba(7, 11, 22, 0.16));
+    }
+    #top .hero-profile-panel {
+      color: #f8fafc;
+      background: rgba(11, 14, 30, 0.76);
+      border-color: rgba(255, 255, 255, 0.2);
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.35);
+      backdrop-filter: blur(16px);
+    }
+    #top .hero-profile-panel .text-slate-900 {
+      color: #f8fafc !important;
+    }
+    #top .hero-profile-panel .text-slate-500 {
+      color: #cbd5e1 !important;
+    }
+    #top .hero-profile-panel .bg-slate-50 {
+      background-color: rgba(255, 255, 255, 0.08) !important;
+      border-color: rgba(255, 255, 255, 0.16) !important;
+    }
+    #top .hero-intro h1,
+    #top .hero-intro .text-slate-900 {
+      color: #f8fafc !important;
+    }
+    #top .hero-intro .text-slate-600 {
+      color: #cbd5e1 !important;
+    }
+    #top .hero-intro .text-slate-700 {
+      color: #e2e8f0 !important;
+    }
+    #top .hero-intro .text-slate-800 {
+      color: #f1f5f9 !important;
+    }
+    #top .hero-intro [class*="text-[#2D2F92]"],
+    #top .hero-profile-panel [class*="text-[#2D2F92]"] {
+      color: #a5b4fc !important;
+    }
+    #top .hero-intro > div:first-child[class*="text-[#2D2F92]"] {
+      color: #3730a3 !important;
+    }
+    #top .hero-intro .no-print button {
+      color: #1e293b !important;
+    }
+    #top .hero-intro > div:last-child {
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+    #top .hero-intro .no-print > a:first-child {
+      background: linear-gradient(110deg, #1e293b, #2d2f92 58%, #d97706);
+      box-shadow: 0 12px 30px rgba(45, 47, 146, 0.34);
+    }
+    @media (max-width: 767px) {
+      .hero-watermark-photo {
+        top: 38%;
+        left: 50%;
+        right: auto;
+        width: min(100vw, 560px);
+        height: 100%;
+        opacity: 0.55;
+      }
+    }
+    @keyframes portrait-drift {
+      from { transform: translate(-50%, -50%) scale(1); }
+      to { transform: translate(calc(-50% - 12px), -49%) scale(1.06); }
+    }
+
+    .hero-roadway {
+      position: absolute;
+      z-index: 1;
+      right: 0;
+      bottom: 0.75rem;
+      left: 0;
+      height: 4.25rem;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .hero-roadway::before,
+    .hero-roadway::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      left: 0;
+      height: 2px;
+    }
+    .hero-roadway::before {
+      top: 50%;
+      background: linear-gradient(90deg, transparent, rgba(45, 47, 146, 0.22) 12%, rgba(45, 47, 146, 0.22) 88%, transparent);
+    }
+    .hero-roadway::after {
+      top: calc(50% + 9px);
+      background: repeating-linear-gradient(90deg, transparent 0 28px, rgba(45, 47, 146, 0.28) 28px 48px, transparent 48px 76px);
+      animation: lane-flow 1.2s linear infinite;
+    }
+    .hero-car {
+      position: absolute;
+      top: calc(50% - 27px);
+      left: 0;
+      width: 112px;
+      height: 52px;
+      filter: drop-shadow(0 5px 5px rgba(15, 23, 42, 0.2));
+      animation: car-drive-right 16s linear infinite;
+      will-change: transform;
+    }
+    .hero-car-two {
+      top: calc(50% - 20px);
+      width: 92px;
+      height: 43px;
+      animation: car-drive-left 21s linear -8s infinite;
+    }
+    .car-wheel {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: wheel-spin 0.55s linear infinite;
+    }
+    @keyframes car-drive-right {
+      from { transform: translateX(-130px); }
+      to { transform: translateX(calc(100vw + 130px)); }
+    }
+    @keyframes car-drive-left {
+      from { transform: translateX(calc(100vw + 130px)) scaleX(-1); }
+      to { transform: translateX(-130px) scaleX(-1); }
+    }
+    @keyframes wheel-spin {
+      to { transform: rotate(360deg); }
+    }
+    @keyframes lane-flow {
+      to { background-position: 76px 0; }
+    }
+
+    body {
+      position: relative;
+      isolation: isolate;
+      overflow-x: hidden;
+      background:
+        radial-gradient(ellipse at 12% 9%, rgba(45, 47, 146, 0.24), transparent 30%),
+        radial-gradient(ellipse at 86% 22%, rgba(217, 119, 6, 0.13), transparent 28%),
+        linear-gradient(135deg, #070b16, #0f172a 55%, #101021) !important;
+      color: #edf2ff;
+    }
+    #portfolio-network-bg {
+      position: fixed;
+      z-index: 0;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.56;
+      pointer-events: none;
+    }
+    header {
+      z-index: 40;
+      background: rgba(7, 11, 22, 0.82) !important;
+      border-color: rgba(255, 255, 255, 0.1) !important;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+      backdrop-filter: blur(18px);
+    }
+    header [class~="text-slate-900"] { color: #f8fafc !important; }
+    header [class~="text-slate-600"],
+    header [class~="text-slate-700"] { color: #d3dded !important; }
+    header [class~="text-slate-500"] { color: #9eabc1 !important; }
+    header [class~="bg-white"] {
+      background: rgba(255, 255, 255, 0.08) !important;
+      border-color: rgba(255, 255, 255, 0.16) !important;
+      color: #edf2ff !important;
+    }
+    #mobile-menu {
+      background: rgba(9, 15, 32, 0.98) !important;
+      border-color: rgba(255, 255, 255, 0.12) !important;
+    }
+    #mobile-menu a { color: #dce5f4 !important; }
+    #top {
+      position: relative;
+      z-index: 1;
+    }
+    #top .hero-intro h1 {
+      max-width: 9ch;
+      font-size: clamp(3.6rem, 8vw, 7.4rem) !important;
+      line-height: 0.88;
+      letter-spacing: -0.075em;
+      background: linear-gradient(100deg, #fff 4%, #a5b4fc 56%, #f8d49a 100%);
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent !important;
+    }
+    main {
+      position: relative;
+      z-index: 1;
+      color: #e4e9f4;
+    }
+    main [class~="bg-white"] {
+      background: linear-gradient(135deg, rgba(17, 27, 49, 0.94), rgba(25, 21, 47, 0.94)) !important;
+      color: #edf2ff;
+    }
+    main [class*="bg-slate-50"] {
+      background: rgba(255, 255, 255, 0.055) !important;
+    }
+    main [class*="bg-indigo-50"] {
+      background: rgba(45, 47, 146, 0.24) !important;
+    }
+    main [class*="bg-amber-50"] {
+      background: rgba(217, 119, 6, 0.16) !important;
+    }
+    main [class*="bg-emerald-50"] {
+      background: rgba(16, 185, 129, 0.14) !important;
+    }
+    main [class~="bg-[#2D2F92]"] {
+      background-color: #4b4fc0 !important;
+    }
+    main [class*="text-slate-900"],
+    main [class*="text-slate-800"],
+    main [class*="text-slate-700"] {
+      color: #f2f5fc !important;
+    }
+    main [class*="text-slate-600"],
+    main [class*="text-slate-500"],
+    main [class*="text-slate-400"] {
+      color: #b6c2d6 !important;
+    }
+    main [class*="text-[#2D2F92]"] { color: #86e1ff !important; }
+    main [class*="text-amber-700"],
+    main [class*="text-amber-900"],
+    main [class*="text-amber-600"] { color: #ffd084 !important; }
+    main [class*="border-slate-200"],
+    main [class*="border-slate-100"] {
+      border-color: rgba(148, 163, 184, 0.2) !important;
+    }
+    main .bg-white.rounded-2xl,
+    main .skill-group,
+    main .cert-card,
+    main .workflow-card {
+      border-color: rgba(148, 163, 184, 0.2);
+      box-shadow: 0 16px 42px rgba(0, 0, 0, 0.24), 0 0 24px rgba(45, 47, 146, 0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+    main .bg-white.rounded-2xl:hover,
+    main .skill-group:hover,
+    main .cert-card:hover,
+    main .workflow-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(129, 140, 248, 0.48);
+      box-shadow: 0 22px 52px rgba(0, 0, 0, 0.32), 0 0 28px rgba(45, 47, 146, 0.18);
+    }
+    main > section::before {
+      text-shadow: 0 0 18px currentColor;
+    }
+    footer {
+      position: relative;
+      z-index: 1;
+      background: linear-gradient(135deg, #101a30, #1e293b 55%, #211a35) !important;
+    }
+    main > section {
+      position: relative;
+      padding-top: clamp(1.5rem, 3vw, 2.5rem);
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    main > section::before {
+      display: block;
+      margin-bottom: 1.25rem;
+      color: #737373;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+    }
+    #about::before { content: "01 / PROFILE"; color: #a5b4fc; }
+    #live-project::before { content: "02 / SELECTED PROJECT"; color: #ffd084; }
+    #skills::before { content: "03 / CAPABILITIES"; color: #86e1ff; }
+    #certifications::before { content: "04 / CREDENTIALS"; color: #a5b4fc; }
+    #education::before { content: "05 / EDUCATION"; color: #ffd084; }
+    main h2 {
+      font-size: clamp(1.8rem, 3vw, 2.7rem);
+      letter-spacing: -0.045em;
+    }
+    main .rounded-2xl {
+      border-radius: 1rem;
+    }
+    main .shadow-sm,
+    main .shadow-md,
+    main .shadow-lg {
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.22);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      #portfolio-network-bg {
+        display: none;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      #top .animate-pulse {
+        animation: none !important;
+      }
+      .hero-animated-bg {
+        animation: none;
+      }
+      .hero-animated-bg::before,
+      .hero-animated-bg::after {
+        animation: none;
+      }
+      .hero-orbit {
+        animation: none;
+      }
+      .hero-watermark-photo {
+        animation: none;
+      }
+      .hero-roadway::after,
+      .hero-car,
+      .car-wheel {
+        animation: none;
+      }
+      .hero-car:first-of-type {
+        left: 12%;
+      }
+      .hero-car-two {
+        left: 74%;
+        transform: scaleX(-1);
+      }
+      main .bg-white.rounded-2xl,
+      main .skill-group,
+      main .cert-card,
+      main .workflow-card,
+      main .bg-white.rounded-2xl:hover,
+      main .skill-group:hover,
+      main .cert-card:hover,
+      main .workflow-card:hover {
+        transform: none;
+        transition: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      #portfolio-network-bg { opacity: 0.38; }
+    }
+
+    /* Print-friendly CV mode */
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+      #portfolio-network-bg {
+        display: none !important;
+      }
+      .hero-animated-bg {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        animation: none !important;
+      }
+      #top .hero-profile-panel {
+        color: #0f172a !important;
+        background: #ffffff !important;
+        border-color: #cbd5e1 !important;
+        box-shadow: none !important;
+        backdrop-filter: none !important;
+      }
+      #top .hero-profile-panel .text-slate-900,
+      #top .hero-intro h1,
+      #top .hero-intro .text-slate-900 {
+        color: #0f172a !important;
+      }
+      #top .hero-profile-panel .text-slate-500,
+      #top .hero-intro .text-slate-600,
+      #top .hero-intro .text-slate-700 {
+        color: #334155 !important;
+      }
+      #top .hero-intro h1 {
+        background: none !important;
+        -webkit-text-fill-color: #0f172a !important;
+        color: #0f172a !important;
+      }
+      .hero-animated-bg::before,
+      .hero-animated-bg::after {
+        display: none !important;
+      }
+      .hero-orbits {
+        display: none !important;
+      }
+      .hero-watermark-photo {
+        display: none !important;
+      }
+      .hero-photo-shade {
+        display: none !important;
+      }
+      .hero-roadway {
+        display: none !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .print-only {
+        display: block !important;
+      }
+      main [class~="bg-white"],
+      main [class*="bg-slate-50"] {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        box-shadow: none !important;
+      }
+      main [class*="text-slate-900"],
+      main [class*="text-slate-800"],
+      main [class*="text-slate-700"],
+      main [class*="text-slate-600"],
+      main [class*="text-slate-500"],
+      main [class*="text-slate-400"] {
+        color: #334155 !important;
+      }
+      main > section {
+        border-color: #cbd5e1 !important;
+      }
+      #about::before,
+      #live-project::before,
+      #skills::before,
+      #certifications::before,
+      #education::before {
+        color: #334155 !important;
+        text-shadow: none !important;
+      }
+      footer {
+        background: #ffffff !important;
+        color: #334155 !important;
+        border-color: #cbd5e1 !important;
+      }
+      footer [class*="text-slate-"] {
+        color: #334155 !important;
+      }
+      section {
+        padding-top: 1.25rem !important;
+        padding-bottom: 1.25rem !important;
+        break-inside: avoid;
+      }
+      .shadow-sm, .shadow-md, .shadow-lg, .shadow-xl {
+        box-shadow: none !important;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-[#F8FAFC] text-slate-800 font-sans antialiased selection:bg-[#2D2F92] selection:text-white">
+
+  <a href="#main-content" class="no-print fixed left-4 top-4 z-[60] -translate-y-20 focus:translate-y-0 rounded-lg bg-white px-4 py-2 text-sm font-semibold text-slate-900 shadow-lg transition">
+    Skip to main content
+  </a>
+  <canvas id="portfolio-network-bg" aria-hidden="true"></canvas>
+
+  <!-- Toast Notification Container -->
+  <div id="toast" role="status" aria-live="polite" class="no-print fixed bottom-6 right-6 z-50 pointer-events-none opacity-0 translate-y-3 transition-all duration-300">
+    <div class="bg-slate-900 text-white px-4 py-3 rounded-xl shadow-xl border border-slate-700/80 flex items-center gap-3 text-sm font-medium">
+      <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center">
+        <i class="fa-solid fa-check text-xs"></i>
+      </span>
+      <span id="toast-message">Copied to clipboard</span>
+    </div>
+  </div>
+
+  <!-- Credential Verification Modal -->
+  <div id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-desc" class="no-print fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-200 relative transform transition-all">
+      <button onclick="closeCertModal()" aria-label="Close modal" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center transition">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="flex items-center gap-3 mb-4">
+        <div id="modal-badge" class="w-12 h-12 rounded-xl bg-[#2D2F92]/10 text-[#2D2F92] flex items-center justify-center font-display font-bold text-lg">
+          EY
+        </div>
+        <div>
+          <span id="modal-tag" class="inline-block text-xs font-semibold uppercase tracking-wider text-amber-700 bg-amber-50 border border-amber-200 px-2.5 py-0.5 rounded-full">
+            Verified Credential
+          </span>
+          <h3 id="modal-title" class="font-display font-bold text-lg text-slate-900 mt-1">Certificate Title</h3>
+        </div>
+      </div>
+
+      <div class="bg-slate-50 rounded-xl p-4 border border-slate-200/80 space-y-2.5 text-sm">
+        <div class="flex justify-between gap-4">
+          <span class="text-slate-500">Issuing Organization</span>
+          <span id="modal-issuer" class="font-semibold text-slate-900 text-right">Ernst & Young Associates LLP</span>
+        </div>
+        <div class="flex justify-between gap-4">
+          <span class="text-slate-500">Recipient</span>
+          <span class="font-semibold text-slate-900">Shorya Dhaka</span>
+        </div>
+        <div class="flex justify-between gap-4">
+          <span class="text-slate-500">Issue Date</span>
+          <span id="modal-date" class="font-semibold text-slate-900">Sep 2026</span>
+        </div>
+        <div id="modal-cert-id-row" class="flex justify-between gap-4">
+          <span class="text-slate-500">Credential ID</span>
+          <div class="flex items-center gap-2">
+            <code id="modal-cert-id" class="font-mono text-xs bg-white px-2 py-1 rounded border border-slate-200 text-[#2D2F92] font-semibold">PJ8JTLY9C1V3L</code>
+            <button onclick="copyModalCertId()" class="text-slate-400 hover:text-[#2D2F92] transition" title="Copy Certificate Number">
+              <i class="fa-regular fa-copy"></i>
+            </button>
+          </div>
+        </div>
+        <div id="modal-duration-row" class="flex justify-between gap-4">
+          <span class="text-slate-500">Duration / Scope</span>
+          <span id="modal-duration" class="font-medium text-slate-800">2 Hours eLearning Program</span>
+        </div>
+      </div>
+
+      <p id="modal-desc" class="text-sm text-slate-600 mt-4 leading-relaxed">
+        Credential details summary.
+      </p>
+
+      <div class="mt-6 flex justify-end">
+        <button onclick="closeCertModal()" class="px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition">
+          Done
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="no-print sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#1E293B] to-[#2D2F92] text-white font-display font-bold text-base flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+          SD
+        </div>
+        <div>
+          <span class="font-display font-bold text-slate-900 tracking-tight block leading-none">Shorya Dhaka</span>
+          <span class="text-[11px] font-medium text-slate-500 tracking-wide">MBA • Marketing & HR</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden xl:flex items-center gap-4 2xl:gap-7 text-sm font-medium text-slate-600">
+        <a href="#about" class="hover:text-[#2D2F92] transition">Summary</a>
+        <a href="#live-project" class="hover:text-[#2D2F92] transition">Live Project</a>
+        <a href="#skills" class="hover:text-[#2D2F92] transition">Skills</a>
+        <a href="#certifications" class="hover:text-[#2D2F92] transition">Certifications</a>
+        <a href="#education" class="hover:text-[#2D2F92] transition">Education</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center gap-2.5">
+        <button onclick="window.print()" class="hidden xl:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 text-xs font-semibold transition shadow-xs">
+          <i class="fa-solid fa-print text-slate-500"></i>
+          Print / Save PDF
+        </button>
+        <a href="#contact" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#2D2F92] hover:bg-[#232575] text-white text-xs sm:text-sm font-semibold transition shadow-sm">
+          <span>Contact</span>
+          <i class="fa-solid fa-arrow-right text-xs"></i>
+        </a>
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" aria-label="Toggle Menu" aria-controls="mobile-menu" aria-expanded="false" class="xl:hidden p-2.5 rounded-xl text-slate-600 hover:bg-slate-100 transition">
+          <i class="fa-solid fa-bars text-lg"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Nav -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-white border-t border-slate-100 px-4 py-3 space-y-1 shadow-lg">
+      <a href="#about" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Professional Summary</a>
+      <a href="#live-project" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Live Project (Guppy Moms)</a>
+      <a href="#skills" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Skills Matrix</a>
+      <a href="#certifications" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Certifications (EY & IITED)</a>
+      <a href="#education" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Education Timeline</a>
+      <div class="pt-2 border-t border-slate-100">
+        <button onclick="window.print()" class="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-100 text-slate-800 text-sm font-semibold">
+          <i class="fa-solid fa-print"></i> Print / Save Portfolio as PDF
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="hero-animated-bg relative overflow-hidden bg-grid-pattern border-b border-slate-200/80 pt-10 pb-16 sm:pt-16 sm:pb-20">
+    <img class="hero-watermark-photo" src="profile.jpeg" alt="" aria-hidden="true" fetchpriority="high" />
+    <div class="hero-photo-shade" aria-hidden="true"></div>
+    <div class="hero-orbits" aria-hidden="true">
+      <span class="hero-orbit"></span>
+      <span class="hero-orbit hero-orbit-two"></span>
+      <span class="hero-orbit hero-orbit-three"></span>
+    </div>
+    <div class="hero-roadway" aria-hidden="true">
+      <svg class="hero-car" viewBox="0 0 140 64" role="presentation">
+        <path d="M12 40 20 27c2-4 5-6 10-6h52c6 0 10 2 14 7l10 12h10c4 0 7 3 7 7v5H12v-6c0-3 0-5 0-6Z" fill="#2D2F92"/>
+        <path d="m27 27-6 10h31V25H31c-2 0-3 1-4 2Zm30-2v12h43l-8-10c-1-1-3-2-6-2Z" fill="#BFDBFE"/>
+        <path d="M16 41h104v5H16z" fill="#1E293B" opacity=".28"/>
+        <g class="car-wheel">
+          <circle cx="39" cy="48" r="10" fill="#0F172A"/>
+          <circle cx="39" cy="48" r="4" fill="#CBD5E1"/>
+          <path d="M39 42v12m-6-6h12m-10-4 8 8m0-8-8 8" stroke="#94A3B8" stroke-width="1.5"/>
+        </g>
+        <g class="car-wheel">
+          <circle cx="94" cy="48" r="10" fill="#0F172A"/>
+          <circle cx="94" cy="48" r="4" fill="#CBD5E1"/>
+          <path d="M94 42v12m-6-6h12m-10-4 8 8m0-8-8 8" stroke="#94A3B8" stroke-width="1.5"/>
+        </g>
+      </svg>
+      <svg class="hero-car hero-car-two" viewBox="0 0 140 64" role="presentation">
+        <path d="M12 40 20 27c2-4 5-6 10-6h52c6 0 10 2 14 7l10 12h10c4 0 7 3 7 7v5H12v-6c0-3 0-5 0-6Z" fill="#D97706"/>
+        <path d="m27 27-6 10h31V25H31c-2 0-3 1-4 2Zm30-2v12h43l-8-10c-1-1-3-2-6-2Z" fill="#FEF3C7"/>
+        <path d="M16 41h104v5H16z" fill="#78350F" opacity=".28"/>
+        <g class="car-wheel">
+          <circle cx="39" cy="48" r="10" fill="#0F172A"/>
+          <circle cx="39" cy="48" r="4" fill="#CBD5E1"/>
+          <path d="M39 42v12m-6-6h12m-10-4 8 8m0-8-8 8" stroke="#94A3B8" stroke-width="1.5"/>
+        </g>
+        <g class="car-wheel">
+          <circle cx="94" cy="48" r="10" fill="#0F172A"/>
+          <circle cx="94" cy="48" r="4" fill="#CBD5E1"/>
+          <path d="M94 42v12m-6-6h12m-10-4 8 8m0-8-8 8" stroke="#94A3B8" stroke-width="1.5"/>
+        </g>
+      </svg>
+    </div>
+    <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+        <!-- Left Column: Identity & Value Proposition -->
+        <div class="hero-intro lg:col-span-8 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 shadow-xs text-xs font-semibold text-[#2D2F92]">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            <span>Open to Management, Marketing & Operations Opportunities</span>
+          </div>
+
+          <div class="space-y-3">
+            <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[3.25rem] text-slate-900 tracking-tight leading-[1.12]">
+              Shorya Dhaka
+            </h1>
+            <p class="text-lg sm:text-xl font-semibold text-[#2D2F92] leading-snug">
+              MBA Candidate (Marketing & Operations) <span class="text-slate-300 mx-1.5 hidden sm:inline">|</span>
+              <span class="block sm:inline text-slate-700 font-medium">Digital & Affiliate Marketing • Business Operations</span>
+            </p>
+          </div>
+
+          <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-2xl">
+            Driving measurable brand reach and structured organizational execution—combining hands-on affiliate campaign management at <strong class="text-slate-800 font-semibold">Guppy Moms</strong> with <strong class="text-slate-800 font-semibold">Ernst & Young (EY)</strong> AI productivity credentials and MBA training at Lovely Professional University.
+          </p>
+
+          <!-- Primary CTA Buttons -->
+          <div class="no-print flex flex-wrap items-center gap-3 pt-1">
+            <a href="#live-project" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-[#1E293B] hover:bg-slate-900 text-white text-sm font-semibold shadow-md transition">
+              <i class="fa-solid fa-rocket text-amber-400"></i>
+              <span>Explore Live Project</span>
+            </a>
+            <button onclick="window.print()" class="inline-flex items-center gap-2.5 px-5 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 text-sm font-semibold shadow-xs transition">
+              <i class="fa-solid fa-file-pdf text-[#2D2F92]"></i>
+              <span>Download / Print CV</span>
+            </button>
+            <a href="#contact" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl text-[#2D2F92] hover:bg-[#2D2F92]/5 text-sm font-semibold transition">
+              <span>Contact Me</span>
+              <i class="fa-solid fa-chevron-right text-xs"></i>
+            </a>
+          </div>
+
+          <!-- Quick Contact Strip -->
+          <div class="pt-3 flex flex-wrap items-center gap-x-6 gap-y-2.5 text-sm text-slate-600 border-t border-slate-200/80">
+            <span class="inline-flex items-center gap-2">
+              <i class="fa-solid fa-location-dot text-amber-600"></i>
+              Phagwara, Punjab / Bijnor, UP, India
+            </span>
+            <button onclick="copyText('dhakashorya66@gmail.com', 'Email address copied!')" class="inline-flex items-center gap-2 hover:text-[#2D2F92] transition cursor-pointer">
+              <i class="fa-solid fa-envelope text-[#2D2F92]"></i>
+              <span>dhakashorya66@gmail.com</span>
+            </button>
+            <button onclick="copyText('+91-9870645304', 'Phone number copied!')" class="inline-flex items-center gap-2 hover:text-[#2D2F92] transition cursor-pointer">
+              <i class="fa-solid fa-phone text-[#2D2F92]"></i>
+              <span>+91-9870645304</span>
+            </button>
+            <a href="https://www.linkedin.com/in/shorya-dhakaa1204" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-[#2D2F92] font-medium hover:underline">
+              <i class="fa-brands fa-linkedin"></i>
+              <span>linkedin.com/in/shorya-dhakaa1204</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Executive Profile Card -->
+        <div class="lg:col-span-4">
+          <div class="hero-profile-panel bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/90 shadow-lg relative overflow-hidden">
+            <div class="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-[#1E293B] via-[#2D2F92] to-amber-500"></div>
+
+            <div class="mb-6 border-b border-slate-200/80 pb-5">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-50 px-2.5 py-0.5 rounded-md border border-amber-200/70">
+                  Executive Profile
+                </span>
+                <h2 class="font-display font-bold text-lg text-slate-900 mt-1">Shorya Dhaka</h2>
+                <p class="text-xs text-slate-500">Lovely Professional University</p>
+              </div>
+            </div>
+
+            <div class="space-y-3 text-sm">
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/70 flex items-center justify-between">
+                <span class="text-slate-500 font-medium">Current Degree </span>
+                <span class="font-semibold text-slate-900"> MBA (2026 – Present)</span>
+              </div>
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/70 flex items-center justify-between">
+                <span class="text-slate-500 font-medium">Focus Areas</span>
+                <span class="font-semibold text-[#2D2F92]">Marketing & Operations</span>
+              </div>
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/70 flex items-center justify-between">
+                <span class="text-slate-500 font-medium">Live Experience</span>
+                <span class="font-semibold text-slate-900">Guppy Moms</span>
+              </div>
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/70 flex items-center justify-between">
+                <span class="text-slate-500 font-medium">Certifications</span>
+                <span class="font-semibold text-slate-900">2 EY + 4 IITED</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Container -->
+  <main id="main-content" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-16 sm:space-y-20">
+
+    <!-- 1. Professional Summary -->
+    <section id="about" class="reveal scroll-mt-24">
+      <div class="flex items-center gap-3 mb-6">
+        <span class="w-8 h-1 rounded-full bg-[#2D2F92]"></span>
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 tracking-tight">Professional Summary</h2>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/90 shadow-sm">
+        <p class="text-slate-700 text-base sm:text-lg leading-relaxed">
+          Motivated and dedicated <strong class="text-slate-900 font-semibold">MBA student</strong> at <strong class="text-slate-900 font-semibold">Lovely Professional University</strong> with a Bachelor's degree in Arts and a strong interest in <strong class="text-[#2D2F92] font-semibold">Marketing</strong> and <strong class="text-[#2D2F92] font-semibold">Operations</strong>. Possesses strong communication, problem-solving, and teamwork skills, with a willingness to learn and adapt in dynamic work environments. Eager to apply academic knowledge, develop practical business skills, and contribute effectively to organizational growth while building a successful career in management.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-6 pt-6 border-t border-slate-100">
+          <div class="flex items-start gap-3">
+            <div class="w-9 h-9 rounded-lg bg-indigo-50 text-[#2D2F92] flex items-center justify-center shrink-0 mt-0.5">
+              <i class="fa-solid fa-bullhorn text-sm"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-sm text-slate-900">Growth & Digital Marketing</h3>
+              <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Affiliate outreach, audience targeting, and campaign conversion analytics.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-9 h-9 rounded-lg bg-amber-50 text-amber-700 flex items-center justify-center shrink-0 mt-0.5">
+              <i class="fa-solid fa-users-gear text-sm"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-sm text-slate-900"> Office Operations</h3>
+              <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Structured coordination, team collaboration, and office administration.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-9 h-9 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5">
+              <i class="fa-solid fa-microchip text-sm"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-sm text-slate-900">AI-Enabled Productivity</h3>
+              <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Certified by Ernst & Young (EY) in AI Literacy and Workplace Productivity.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Live Project Showcase (Featured Case Study) -->
+    <section id="live-project" class="reveal scroll-mt-24">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+        <div>
+          <div class="flex items-center gap-3">
+            <span class="w-8 h-1 rounded-full bg-amber-500"></span>
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-700">Featured Live Project</span>
+          </div>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 tracking-tight mt-1">
+            Projects & Live Industry Execution
+          </h2>
+        </div>
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-semibold">
+          <i class="fa-solid fa-circle-check"></i> Completed • 2026
+        </span>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200/90 shadow-md overflow-hidden">
+        <!-- Project Banner Header -->
+        <div class="bg-gradient-to-r from-[#1E293B] to-[#2D2F92] p-6 sm:p-8 text-white">
+          <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-amber-300 text-xs font-semibold mb-3">
+                <i class="fa-solid fa-chart-line"></i>
+                Digital & Affiliate Marketing Campaign Execution
+              </div>
+              <h3 class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight">
+                Affiliate Marketing | Guppy Moms
+              </h3>
+              <p class="text-slate-200 text-sm sm:text-base mt-1">
+                Live Project • Brand Promotion, Referral Analytics & Audience Acquisition
+              </p>
+            </div>
+
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-xl bg-white/10 border border-white/15 text-xs font-medium">Social Media Channels</span>
+              <span class="px-3 py-1.5 rounded-xl bg-white/10 border border-white/15 text-xs font-medium">Conversion Tracking</span>
+              <span class="px-3 py-1.5 rounded-xl bg-white/10 border border-white/15 text-xs font-medium">Brand Alignment</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Body -->
+        <div class="p-6 sm:p-8 space-y-8">
+          <!-- Key Contributions -->
+          <div>
+            <h4 class="font-display font-bold text-sm uppercase tracking-wider text-slate-400 mb-4">
+              Key Deliverables & Impact Highlights
+            </h4>
+            <ul class="space-y-4">
+              <li class="flex items-start gap-3.5 p-4 rounded-xl bg-slate-50/80 border border-slate-200/70">
+                <span class="w-7 h-7 rounded-lg bg-[#2D2F92] text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">01</span>
+                <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
+                  <strong class="text-slate-900 font-semibold">Multi-Channel Affiliate Execution:</strong> Executed affiliate marketing campaigns to promote Guppy Moms products across targeted social media and digital channels, driving qualified product discovery.
+                </p>
+              </li>
+              <li class="flex items-start gap-3.5 p-4 rounded-xl bg-slate-50/80 border border-slate-200/70">
+                <span class="w-7 h-7 rounded-lg bg-[#2D2F92] text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">02</span>
+                <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
+                  <strong class="text-slate-900 font-semibold">Performance & Conversion Analytics:</strong> Tracked audience engagement, referral traffic, and campaign conversion metrics to continuously optimize promotional content and outreach reach.
+                </p>
+              </li>
+              <li class="flex items-start gap-3.5 p-4 rounded-xl bg-slate-50/80 border border-slate-200/70">
+                <span class="w-7 h-7 rounded-lg bg-[#2D2F92] text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">03</span>
+                <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
+                  <strong class="text-slate-900 font-semibold">Cross-Team Brand Alignment:</strong> Collaborated closely with the Guppy Moms team to align brand messaging and customer acquisition strategies with target audience needs.
+                </p>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Interactive Campaign Workflow Breakdown -->
+          <div class="pt-6 border-t border-slate-100">
+            <div class="flex items-center justify-between mb-4">
+              <h4 class="font-display font-bold text-sm uppercase tracking-wider text-slate-400">
+                Campaign Execution Workflow
+              </h4>
+              <span class="text-xs text-slate-400 hidden sm:inline">Click any stage to inspect focus</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3" id="workflow-grid">
+              <button onclick="selectWorkflowStage(0)" class="workflow-card text-left p-4 rounded-xl border-2 border-[#2D2F92] bg-[#2D2F92]/5 transition cursor-pointer">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-xs font-bold text-[#2D2F92]">STAGE 01</span>
+                  <i class="fa-solid fa-bullseye text-[#2D2F92]"></i>
+                </div>
+                <div class="font-display font-bold text-sm text-slate-900">Audience Targeting</div>
+                <p class="text-xs text-slate-600 mt-1">Identified high-intent parenting & consumer segments aligned with Guppy Moms.</p>
+              </button>
+
+              <button onclick="selectWorkflowStage(1)" class="workflow-card text-left p-4 rounded-xl border border-slate-200 bg-white hover:border-slate-300 transition cursor-pointer">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-xs font-bold text-slate-400">STAGE 02</span>
+                  <i class="fa-solid fa-share-nodes text-slate-500"></i>
+                </div>
+                <div class="font-display font-bold text-sm text-slate-900">Content & Distribution</div>
+                <p class="text-xs text-slate-600 mt-1">Deployed tailored affiliate creatives and referral links across digital channels.</p>
+              </button>
+
+              <button onclick="selectWorkflowStage(2)" class="workflow-card text-left p-4 rounded-xl border border-slate-200 bg-white hover:border-slate-300 transition cursor-pointer">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-xs font-bold text-slate-400">STAGE 03</span>
+                  <i class="fa-solid fa-chart-pie text-slate-500"></i>
+                </div>
+                <div class="font-display font-bold text-sm text-slate-900">Referral & Analytics</div>
+                <p class="text-xs text-slate-600 mt-1">Monitored click-throughs, engagement rates, and conversion funnel metrics.</p>
+              </button>
+
+              <button onclick="selectWorkflowStage(3)" class="workflow-card text-left p-4 rounded-xl border border-slate-200 bg-white hover:border-slate-300 transition cursor-pointer">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-xs font-bold text-slate-400">STAGE 04</span>
+                  <i class="fa-solid fa-sliders text-slate-500"></i>
+                </div>
+                <div class="font-display font-bold text-sm text-slate-900">Iterative Optimization</div>
+                <p class="text-xs text-slate-600 mt-1">Refined messaging and outreach timing with the brand team for higher ROI.</p>
+              </button>
+            </div>
+
+            <div id="workflow-detail-box" class="mt-4 p-4 rounded-xl bg-slate-900 text-slate-100 text-xs sm:text-sm flex items-center gap-3">
+              <i class="fa-solid fa-circle-info text-amber-400 text-base shrink-0"></i>
+              <span id="workflow-detail-text">
+                <strong>Stage 01 — Audience Targeting:</strong> Mapped customer personas and high-engagement digital communities to ensure product recommendations reached relevant buyers.
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Interactive Skills Matrix -->
+    <section id="skills" class="reveal scroll-mt-24">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+        <div>
+          <div class="flex items-center gap-3">
+            <span class="w-8 h-1 rounded-full bg-[#2D2F92]"></span>
+            <span class="text-xs font-bold uppercase tracking-wider text-[#2D2F92]">Core Competencies</span>
+          </div>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 tracking-tight mt-1">
+            Skills Summary
+          </h2>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="no-print inline-flex flex-wrap gap-1.5 bg-white p-1.5 rounded-xl border border-slate-200 shadow-xs" role="tablist">
+          <button onclick="filterSkills('all', this)" class="skill-tab active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-[#2D2F92] text-white transition">
+            All (18)
+          </button>
+          <button onclick="filterSkills('tools', this)" class="skill-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:bg-slate-100 transition">
+            Tools & Platforms
+          </button>
+          <button onclick="filterSkills('functional', this)" class="skill-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:bg-slate-100 transition">
+            Functional Skills
+          </button>
+          <button onclick="filterSkills('power', this)" class="skill-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:bg-slate-100 transition">
+            Power Skills
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6" id="skills-container">
+        <!-- Tools & Platforms -->
+        <div data-category="tools" class="skill-group bg-white rounded-2xl p-6 border border-slate-200/90 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-10 h-10 rounded-xl bg-indigo-50 text-[#2D2F92] flex items-center justify-center">
+                <i class="fa-solid fa-laptop-code"></i>
+              </div>
+              <span class="text-xs font-semibold text-slate-400">5 Skills</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-slate-900 mb-3">Tools / Platforms</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium text-slate-800">Microsoft Excel</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium text-slate-800">Google Sheets</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium text-slate-800">Microsoft PowerPoint</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium text-slate-800">Presentation Tools</span>
+              <span class="px-3 py-1.5 rounded-lg bg-amber-50 border border-amber-200/80 text-xs font-semibold text-amber-900">AI Productivity Tools</span>
+            </div>
+          </div>
+          <p class="text-xs text-slate-500 mt-5 pt-4 border-t border-slate-100">
+            Data reporting, executive presentations, and AI-assisted office workflows.
+          </p>
+        </div>
+
+        <!-- Functional Skills -->
+        <div data-category="functional" class="skill-group bg-white rounded-2xl p-6 border border-slate-200/90 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center">
+                <i class="fa-solid fa-briefcase"></i>
+              </div>
+              <span class="text-xs font-semibold text-slate-400">6 Skills</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-slate-900 mb-3">Functional Skills</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg bg-indigo-50/70 border border-indigo-200/70 text-xs font-semibold text-[#2D2F92]">Affiliate Marketing</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium text-slate-800">Digital Marketing</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium text-slate-800">Advertising & Sales Promotion</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium text-slate-800">Market Research & Survey</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium text-slate-800">Office Management</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium text-slate-800">HR Coordination</span>
+            </div>
+          </div>
+          <p class="text-xs text-slate-500 mt-5 pt-4 border-t border-slate-100">
+            End-to-end campaign support, primary survey execution, and people coordination.
+          </p>
+        </div>
+
+        <!-- Power Skills -->
+        <div data-category="power" class="skill-group bg-white rounded-2xl p-6 border border-slate-200/90 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center">
+                <i class="fa-solid fa-people-arrows"></i>
+              </div>
+              <span class="text-xs font-semibold text-slate-400">7 Skills</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-slate-900 mb-3">Power Skills</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium text-slate-800">Communication</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium text-slate-800">Leadership</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium text-slate-800">Teamwork</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium text-slate-800">Problem Solving</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium text-slate-800">Time Management</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium text-slate-800">Adaptability</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-medium text-slate-800">Ownership</span>
+            </div>
+          </div>
+          <p class="text-xs text-slate-500 mt-5 pt-4 border-t border-slate-100">
+            Collaborative execution, accountability, and clear stakeholder communication.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Certifications & Credentials -->
+    <section id="certifications" class="reveal scroll-mt-24">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+        <div>
+          <div class="flex items-center gap-3">
+            <span class="w-8 h-1 rounded-full bg-amber-500"></span>
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-700">Verified Credentials</span>
+          </div>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 tracking-tight mt-1">
+            Certifications & Certificates
+          </h2>
+        </div>
+
+        <div class="no-print inline-flex gap-1.5 bg-white p-1.5 rounded-xl border border-slate-200 shadow-xs">
+          <button onclick="filterCerts('all', this)" class="cert-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-[#2D2F92] text-white transition">
+            All (6)
+          </button>
+          <button onclick="filterCerts('ey', this)" class="cert-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:bg-slate-100 transition">
+            Ernst & Young (EY)
+          </button>
+          <button onclick="filterCerts('iited', this)" class="cert-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:bg-slate-100 transition">
+            IITED
+          </button>
+        </div>
+      </div>
+
+      <!-- Featured EY Credentials Row -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-5">
+        <!-- EY Cert 1 -->
+        <div data-issuer="ey" class="cert-card bg-white rounded-2xl p-6 border-2 border-slate-900/10 hover:border-[#2D2F92]/50 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-4 mb-4">
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-xl bg-[#1E293B] text-[#FFE600] font-display font-extrabold text-lg flex items-center justify-center shadow-xs shrink-0">
+                  EY
+                </div>
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Ernst & Young Associates LLP</span>
+                  <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 leading-snug">
+                    AI Literacy Essentials eLearning Program
+                  </h3>
+                </div>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold shrink-0">
+                Sep 2026
+              </span>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2 text-xs text-slate-600 mb-4">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-slate-50 border border-slate-200 font-mono font-medium text-slate-800">
+                <i class="fa-solid fa-shield-halved text-emerald-600"></i>
+                ID: PJ8JTLY9C1V3L
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-slate-50 border border-slate-200">
+                <i class="fa-regular fa-clock text-slate-400"></i>
+                2 Hours
+              </span>
+            </div>
+          </div>
+
+          <div class="no-print pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs text-emerald-700 font-medium flex items-center gap-1.5">
+              <i class="fa-solid fa-circle-check"></i> Verified Certificate
+            </span>
+            <button onclick="openCertModal('AI Literacy Essentials eLearning Program', 'Ernst & Young Associates LLP (EY)', 'Sunday, Sep 13, 2026', 'PJ8JTLY9C1V3L', '2 Hours eLearning Program', 'EY', 'Foundational training in artificial intelligence concepts, ethical AI usage, prompt fundamentals, and business applications verified by Ernst & Young Associates LLP.')" class="text-xs font-semibold text-[#2D2F92] hover:underline flex items-center gap-1 cursor-pointer">
+              <span>Inspect Credential</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- EY Cert 2 -->
+        <div data-issuer="ey" class="cert-card bg-white rounded-2xl p-6 border-2 border-slate-900/10 hover:border-[#2D2F92]/50 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-4 mb-4">
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-xl bg-[#1E293B] text-[#FFE600] font-display font-extrabold text-lg flex items-center justify-center shadow-xs shrink-0">
+                  EY
+                </div>
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Ernst & Young Associates LLP</span>
+                  <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 leading-snug">
+                    AI for Productivity eLearning Program
+                  </h3>
+                </div>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold shrink-0">
+                Sep 2026
+              </span>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2 text-xs text-slate-600 mb-4">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-slate-50 border border-slate-200 font-mono font-medium text-slate-800">
+                <i class="fa-solid fa-shield-halved text-emerald-600"></i>
+                ID: IF2OEDM3Y63HN
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-slate-50 border border-slate-200">
+                <i class="fa-regular fa-clock text-slate-400"></i>
+                2 Hours
+              </span>
+            </div>
+          </div>
+
+          <div class="no-print pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs text-emerald-700 font-medium flex items-center gap-1.5">
+              <i class="fa-solid fa-circle-check"></i> Verified Certificate
+            </span>
+            <button onclick="openCertModal('AI for Productivity eLearning Program', 'Ernst & Young Associates LLP (EY)', 'Tuesday, Sep 15, 2026', 'IF2OEDM3Y63HN', '2 Hours eLearning Program', 'EY', 'Practical application of generative AI tools to streamline workplace documentation, research synthesis, and daily operational productivity, verified by Ernst & Young Associates LLP.')" class="text-xs font-semibold text-[#2D2F92] hover:underline flex items-center gap-1 cursor-pointer">
+              <span>Inspect Credential</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- IITED Credentials Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <!-- IITED 1 -->
+        <div data-issuer="iited" class="cert-card bg-white rounded-2xl p-5 border border-slate-200/90 hover:border-[#2D2F92]/40 shadow-xs transition flex items-start justify-between gap-4">
+          <div class="flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-indigo-50 text-[#2D2F92] flex items-center justify-center shrink-0 mt-0.5">
+              <i class="fa-solid fa-magnifying-glass-chart"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-sm sm:text-base text-slate-900">Research Survey</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Indian Institute of Technology & Entrepreneurship Development</p>
+              <button onclick="openCertModal('Research Survey', 'Indian Institute of Technology & Entrepreneurship Development', 'Jul 2025', '', 'Professional Certification', 'IITED', 'Structured training in questionnaire design, primary market data collection, sampling methodology, and survey interpretation.')" class="no-print mt-2 text-xs font-semibold text-[#2D2F92] hover:underline cursor-pointer">
+                View Details →
+              </button>
+            </div>
+          </div>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold shrink-0">Jul 2025</span>
+        </div>
+
+        <!-- IITED 2 -->
+        <div data-issuer="iited" class="cert-card bg-white rounded-2xl p-5 border border-slate-200/90 hover:border-[#2D2F92]/40 shadow-xs transition flex items-start justify-between gap-4">
+          <div class="flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-indigo-50 text-[#2D2F92] flex items-center justify-center shrink-0 mt-0.5">
+              <i class="fa-solid fa-hashtag"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-sm sm:text-base text-slate-900">Digital Marketing</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Indian Institute of Technology & Entrepreneurship Development</p>
+              <button onclick="openCertModal('Digital Marketing', 'Indian Institute of Technology & Entrepreneurship Development', 'Mar 2025', '', 'Professional Certification', 'IITED', 'Comprehensive coverage of social media marketing, digital campaign funnels, audience engagement, and online brand positioning.')" class="no-print mt-2 text-xs font-semibold text-[#2D2F92] hover:underline cursor-pointer">
+                View Details →
+              </button>
+            </div>
+          </div>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold shrink-0">Mar 2025</span>
+        </div>
+
+        <!-- IITED 3 -->
+        <div data-issuer="iited" class="cert-card bg-white rounded-2xl p-5 border border-slate-200/90 hover:border-[#2D2F92]/40 shadow-xs transition flex items-start justify-between gap-4">
+          <div class="flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-indigo-50 text-[#2D2F92] flex items-center justify-center shrink-0 mt-0.5">
+              <i class="fa-solid fa-rectangle-ad"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-sm sm:text-base text-slate-900">Advertising Sales Promotion and Sales Management</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Indian Institute of Technology & Entrepreneurship Development</p>
+              <button onclick="openCertModal('Advertising Sales Promotion and Sales Management', 'Indian Institute of Technology & Entrepreneurship Development', 'Jun 2024', '', 'Professional Certification', 'IITED', 'Principles of promotional campaign planning, sales channel coordination, customer persuasion, and brand communication.')" class="no-print mt-2 text-xs font-semibold text-[#2D2F92] hover:underline cursor-pointer">
+                View Details →
+              </button>
+            </div>
+          </div>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold shrink-0">Jun 2024</span>
+        </div>
+
+        <!-- IITED 4 -->
+        <div data-issuer="iited" class="cert-card bg-white rounded-2xl p-5 border border-slate-200/90 hover:border-[#2D2F92]/40 shadow-xs transition flex items-start justify-between gap-4">
+          <div class="flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-indigo-50 text-[#2D2F92] flex items-center justify-center shrink-0 mt-0.5">
+              <i class="fa-solid fa-folder-open"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-sm sm:text-base text-slate-900">Office Management and Computer Application</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Indian Institute of Technology & Entrepreneurship Development</p>
+              <button onclick="openCertModal('Office Management and Computer Application', 'Indian Institute of Technology & Entrepreneurship Development', 'Feb 2024', '', 'Professional Certification', 'IITED', 'Administrative record keeping, business correspondence, spreadsheet operations, and office workflow organization.')" class="no-print mt-2 text-xs font-semibold text-[#2D2F92] hover:underline cursor-pointer">
+                View Details →
+              </button>
+            </div>
+          </div>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold shrink-0">Feb 2024</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Education Timeline -->
+    <section id="education" class="reveal scroll-mt-24">
+      <div class="flex items-center gap-3 mb-6">
+        <span class="w-8 h-1 rounded-full bg-[#2D2F92]"></span>
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 tracking-tight">Education Timeline</h2>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/90 shadow-sm">
+        <div class="relative border-l-2 border-slate-200 ml-3 sm:ml-4 space-y-8">
+
+          <!-- MBA -->
+          <div class="relative pl-7 sm:pl-9">
+            <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#2D2F92] ring-4 ring-indigo-100"></span>
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+              <h3 class="font-display font-bold text-lg text-slate-900">
+                Lovely Professional University
+              </h3>
+              <span class="inline-flex items-center gap-1.5 text-xs font-bold text-[#2D2F92] bg-indigo-50 px-3 py-1 rounded-full w-fit">
+                Aug 2026 – Present
+              </span>
+            </div>
+            <p class="text-sm sm:text-base font-semibold text-slate-700 mt-1">
+              Master of Business Administration (MBA) — Marketing & Operations
+            </p>
+            <p class="text-xs sm:text-sm text-slate-500 mt-0.5">
+              <i class="fa-solid fa-location-dot text-slate-400 mr-1"></i> Phagwara, Punjab, India
+            </p>
+          </div>
+
+          <!-- BA -->
+          <div class="relative pl-7 sm:pl-9">
+            <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-700 ring-4 ring-slate-100"></span>
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+              <h3 class="font-display font-bold text-lg text-slate-900">
+                Mahatma Jyotiba Phule Rohilkhand University
+              </h3>
+              <span class="text-xs font-semibold text-slate-600 bg-slate-100 px-3 py-1 rounded-full w-fit">
+                Aug 2023 – Jul 2026
+              </span>
+            </div>
+            <p class="text-sm sm:text-base font-semibold text-slate-700 mt-1">
+              Bachelor of Arts (B.A.) <span class="text-slate-400 font-normal mx-1.5">•</span> <span class="text-[#2D2F92] font-semibold">Percentage: 64%</span>
+            </p>
+            <p class="text-xs sm:text-sm text-slate-500 mt-0.5">
+              <i class="fa-solid fa-location-dot text-slate-400 mr-1"></i> Bijnor, Uttar Pradesh, India
+            </p>
+          </div>
+
+          <!-- Intermediate -->
+          <div class="relative pl-7 sm:pl-9">
+            <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-400 ring-4 ring-slate-100"></span>
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900">
+                AN International School
+              </h3>
+              <span class="text-xs font-semibold text-slate-600 bg-slate-100 px-3 py-1 rounded-full w-fit">
+                Apr 2022 – May 2023
+              </span>
+            </div>
+            <p class="text-sm font-semibold text-slate-700 mt-1">
+              Intermediate (Class XII) <span class="text-slate-400 font-normal mx-1.5">•</span> <span class="text-slate-800 font-semibold">Percentage: 75%</span>
+            </p>
+            <p class="text-xs sm:text-sm text-slate-500 mt-0.5">
+              <i class="fa-solid fa-location-dot text-slate-400 mr-1"></i> Bijnor, Uttar Pradesh, India
+            </p>
+          </div>
+
+          <!-- Matriculation -->
+          <div class="relative pl-7 sm:pl-9">
+            <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-300 ring-4 ring-slate-100"></span>
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900">
+                AN International School
+              </h3>
+              <span class="text-xs font-semibold text-slate-600 bg-slate-100 px-3 py-1 rounded-full w-fit">
+                Apr 2021 – May 2022
+              </span>
+            </div>
+            <p class="text-sm font-semibold text-slate-700 mt-1">
+              Matriculation (Class X) <span class="text-slate-400 font-normal mx-1.5">•</span> <span class="text-slate-800 font-semibold">Percentage: 57%</span>
+            </p>
+            <p class="text-xs sm:text-sm text-slate-500 mt-0.5">
+              <i class="fa-solid fa-location-dot text-slate-400 mr-1"></i> Bijnor, Uttar Pradesh, India
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Contact & Quick Copy Footer -->
+  <footer id="contact" class="bg-[#1E293B] text-white border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center pb-10 border-b border-slate-700/80">
+        <div class="lg:col-span-7 space-y-3">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-amber-400">
+            Get in Touch
+          </span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight">
+            Ready to contribute to Marketing & Operations.
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base max-w-xl leading-relaxed">
+            Available for summer internships, live corporate projects, and management trainee opportunities. Click below to copy contact details instantly or connect on LinkedIn.
+          </p>
+        </div>
+
+        <div class="lg:col-span-5 space-y-3">
+          <!-- Copy Email -->
+          <div class="flex items-center justify-between gap-3 p-3.5 rounded-xl bg-slate-800/90 border border-slate-700">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="w-9 h-9 rounded-lg bg-[#2D2F92] text-white flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-envelope text-sm"></i>
+              </div>
+              <div class="truncate">
+                <div class="text-[11px] text-slate-400">Email Address</div>
+                <div class="text-sm font-semibold truncate">dhakashorya66@gmail.com</div>
+              </div>
+            </div>
+            <button onclick="copyText('dhakashorya66@gmail.com', 'Email copied to clipboard!')" class="no-print px-3 py-1.5 rounded-lg bg-slate-700 hover:bg-slate-600 text-xs font-semibold transition shrink-0 cursor-pointer">
+              Copy
+            </button>
+          </div>
+
+          <!-- Copy Mobile -->
+          <div class="flex items-center justify-between gap-3 p-3.5 rounded-xl bg-slate-800/90 border border-slate-700">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="w-9 h-9 rounded-lg bg-amber-600 text-white flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-phone text-sm"></i>
+              </div>
+              <div class="truncate">
+                <div class="text-[11px] text-slate-400">Mobile Number</div>
+                <div class="text-sm font-semibold">+91-9870645304</div>
+              </div>
+            </div>
+            <button onclick="copyText('+91-9870645304', 'Mobile number copied to clipboard!')" class="no-print px-3 py-1.5 rounded-lg bg-slate-700 hover:bg-slate-600 text-xs font-semibold transition shrink-0 cursor-pointer">
+              Copy
+            </button>
+          </div>
+
+          <!-- LinkedIn & Print Row -->
+          <div class="no-print grid grid-cols-2 gap-3 pt-1">
+            <a href="https://www.linkedin.com/in/shorya-dhakaa1204" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#0A66C2] hover:bg-[#0958a8] text-white text-xs sm:text-sm font-semibold transition">
+              <i class="fa-brands fa-linkedin text-base"></i>
+              <span>LinkedIn Profile</span>
+            </a>
+            <button onclick="window.print()" class="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-white hover:bg-slate-100 text-slate-900 text-xs sm:text-sm font-semibold transition cursor-pointer">
+              <i class="fa-solid fa-print"></i>
+              <span>Print / PDF View</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <div>
+          © 2026 <strong class="text-slate-200">Shorya Dhaka</strong> • MBA Candidate (Marketing & Operations)
+        </div>
+        <div>
+          Phagwara, Punjab & Bijnor, Uttar Pradesh, India
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Scripts -->
+  <script>
+    // Mobile navigation toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      const isOpen = !mobileMenu.classList.toggle('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Toast feedback helper
+    let toastTimeout;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = message;
+      toast.classList.remove('opacity-0', 'translate-y-3');
+      toast.classList.add('opacity-100', 'translate-y-0');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-3');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2600);
+    }
+
+    // Reliable clipboard copy using execCommand fallback for iframe compatibility
+    function copyText(text, successMessage) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast(successMessage || 'Copied to clipboard!');
+        }).catch(() => {
+          showToast('Could not copy automatically.');
+        });
+        return;
+      }
+      const tempInput = document.createElement('textarea');
+      tempInput.value = text;
+      tempInput.style.position = 'fixed';
+      tempInput.style.left = '-9999px';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMessage || 'Copied to clipboard!');
+      } catch (err) {
+        showToast('Could not copy automatically.');
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    // Interactive Workflow Stage Switcher (Guppy Moms)
+    const workflowDescriptions = [
+      '<strong>Stage 01 — Audience Targeting:</strong> Mapped customer personas and high-engagement digital communities to ensure product recommendations reached relevant buyers.',
+      '<strong>Stage 02 — Content & Channel Distribution:</strong> Created and distributed engaging affiliate posts across social media channels aligned with Guppy Moms brand guidelines.',
+      '<strong>Stage 03 — Referral & Conversion Analytics:</strong> Tracked referral link clicks, audience engagement rates, and conversion metrics to evaluate campaign effectiveness.',
+      '<strong>Stage 04 — Iterative Optimization:</strong> Partnered with the Guppy Moms team to refine messaging hooks and posting cadence for stronger customer acquisition.'
+    ];
+
+    function selectWorkflowStage(index) {
+      const cards = document.querySelectorAll('.workflow-card');
+      cards.forEach((card, i) => {
+        const label = card.querySelector('span');
+        const icon = card.querySelector('i');
+        if (i === index) {
+          card.className = 'workflow-card text-left p-4 rounded-xl border-2 border-[#2D2F92] bg-[#2D2F92]/5 transition cursor-pointer';
+          label.className = 'text-xs font-bold text-[#2D2F92]';
+          icon.classList.remove('text-slate-500');
+          icon.classList.add('text-[#2D2F92]');
+        } else {
+          card.className = 'workflow-card text-left p-4 rounded-xl border border-slate-200 bg-white hover:border-slate-300 transition cursor-pointer';
+          label.className = 'text-xs font-bold text-slate-400';
+          icon.classList.remove('text-[#2D2F92]');
+          icon.classList.add('text-slate-500');
+        }
+      });
+      document.getElementById('workflow-detail-text').innerHTML = workflowDescriptions[index];
+    }
+
+    // Interactive Skills Filter
+    function filterSkills(category, btn) {
+      document.querySelectorAll('.skill-tab').forEach(tab => {
+        tab.classList.remove('bg-[#2D2F92]', 'text-white');
+        tab.classList.add('text-slate-600', 'hover:bg-slate-100');
+      });
+      btn.classList.add('bg-[#2D2F92]', 'text-white');
+      btn.classList.remove('text-slate-600', 'hover:bg-slate-100');
+
+      const groups = document.querySelectorAll('.skill-group');
+      const container = document.getElementById('skills-container');
+      if (category === 'all') {
+        container.classList.remove('md:grid-cols-1');
+        container.classList.add('md:grid-cols-3');
+      } else {
+        container.classList.remove('md:grid-cols-3');
+        container.classList.add('md:grid-cols-1');
+      }
+
+      groups.forEach(group => {
+        if (category === 'all' || group.dataset.category === category) {
+          group.classList.remove('hidden');
+        } else {
+          group.classList.add('hidden');
+        }
+      });
+    }
+
+    // Interactive Certifications Filter
+    function filterCerts(issuer, btn) {
+      document.querySelectorAll('.cert-tab').forEach(tab => {
+        tab.classList.remove('bg-[#2D2F92]', 'text-white');
+        tab.classList.add('text-slate-600', 'hover:bg-slate-100');
+      });
+      btn.classList.add('bg-[#2D2F92]', 'text-white');
+      btn.classList.remove('text-slate-600', 'hover:bg-slate-100');
+
+      document.querySelectorAll('.cert-card').forEach(card => {
+        if (issuer === 'all' || card.dataset.issuer === issuer) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    // Credential Detail Modal
+    let currentModalCertId = '';
+    let modalTrigger = null;
+    function openCertModal(title, issuer, date, certId, duration, badgeText, desc) {
+      modalTrigger = document.activeElement;
+      document.getElementById('modal-title').textContent = title;
+      document.getElementById('modal-issuer').textContent = issuer;
+      document.getElementById('modal-date').textContent = date;
+      document.getElementById('modal-duration').textContent = duration;
+      document.getElementById('modal-badge').textContent = badgeText;
+      document.getElementById('modal-desc').textContent = desc;
+
+      const certIdRow = document.getElementById('modal-cert-id-row');
+      if (certId) {
+        currentModalCertId = certId;
+        document.getElementById('modal-cert-id').textContent = certId;
+        certIdRow.classList.remove('hidden');
+        certIdRow.classList.add('flex');
+      } else {
+        currentModalCertId = '';
+        certIdRow.classList.add('hidden');
+        certIdRow.classList.remove('flex');
+      }
+
+      const modal = document.getElementById('cert-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      modal.querySelector('button').focus();
+    }
+
+    function closeCertModal() {
+      const modal = document.getElementById('cert-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+      if (modalTrigger) modalTrigger.focus();
+    }
+
+    function copyModalCertId() {
+      if (currentModalCertId) {
+        copyText(currentModalCertId, 'Certificate ID copied!');
+      }
+    }
+
+    // Close modal on backdrop click or Escape key
+    document.getElementById('cert-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'cert-modal') closeCertModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeCertModal();
+    });
+
+    // Subtle Scroll Reveal Observer
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.08 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    (() => {
+      const canvas = document.getElementById('portfolio-network-bg');
+      const context = canvas && canvas.getContext('2d');
+      if (!canvas || !context || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+      let width = 0;
+      let height = 0;
+      let frameId = 0;
+      let particles = [];
+
+      function resizeCanvas() {
+        const ratio = Math.min(window.devicePixelRatio || 1, 1.5);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = Math.round(width * ratio);
+        canvas.height = Math.round(height * ratio);
+        canvas.style.width = width + 'px';
+        canvas.style.height = height + 'px';
+        context.setTransform(ratio, 0, 0, ratio, 0, 0);
+
+        const count = Math.max(22, Math.min(56, Math.round(width * height / 36000)));
+        particles = Array.from({ length: count }, () => ({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          vx: (Math.random() - 0.5) * 0.32,
+          vy: (Math.random() - 0.5) * 0.32,
+          gold: Math.random() < 0.2
+        }));
+      }
+
+      function draw() {
+        frameId = 0;
+        if (document.hidden) return;
+
+        context.clearRect(0, 0, width, height);
+        const connectionDistance = Math.min(190, Math.max(115, width * 0.14));
+
+        for (let i = 0; i < particles.length; i++) {
+          const point = particles[i];
+          point.x += point.vx;
+          point.y += point.vy;
+          if (point.x < 0 || point.x > width) point.vx *= -1;
+          if (point.y < 0 || point.y > height) point.vy *= -1;
+
+          for (let j = i + 1; j < particles.length; j++) {
+            const other = particles[j];
+            const dx = point.x - other.x;
+            const dy = point.y - other.y;
+            const distance = Math.sqrt(dx * dx + dy * dy);
+            if (distance >= connectionDistance) continue;
+
+            const opacity = (1 - distance / connectionDistance) * 0.22;
+            const rgb = point.gold || other.gold ? '217,119,6' : '99,102,241';
+            context.strokeStyle = 'rgba(' + rgb + ',' + opacity + ')';
+            context.lineWidth = 0.8;
+            context.beginPath();
+            context.moveTo(point.x, point.y);
+            context.lineTo(other.x, other.y);
+            context.stroke();
+          }
+
+          context.fillStyle = point.gold
+            ? 'rgba(255,214,140,0.68)'
+            : 'rgba(165,180,252,0.62)';
+          context.beginPath();
+          context.arc(point.x, point.y, point.gold ? 1.7 : 1.35, 0, Math.PI * 2);
+          context.fill();
+        }
+
+        frameId = window.requestAnimationFrame(draw);
+      }
+
+      function startAnimation() {
+        if (!frameId && !document.hidden) frameId = window.requestAnimationFrame(draw);
+      }
+
+      function stopAnimation() {
+        if (frameId) window.cancelAnimationFrame(frameId);
+        frameId = 0;
+      }
+
+      resizeCanvas();
+      startAnimation();
+      window.addEventListener('resize', resizeCanvas, { passive: true });
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) stopAnimation();
+        else startAnimation();
+      });
+    })();
+  </script>
+</body>
+</html>
